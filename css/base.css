@@ -1,0 +1,459 @@
+/*
+-----------------------------------------------
+MicaGrafica_V2 Base Style Sheet
+Author:   Mikal Morello (Micagrafica.com)
+Date:     18 Novemeber 2009
+----------------------------------------------- */
+
+
+/* ---------------------- =SCROLLING STYLES */
+
+body {
+	height:100%;
+	width:100%;
+	margin:0;
+	padding:0;
+	overflow:hidden;
+	text-align:center;
+}
+
+#wrapper {
+	width:100%;
+	height:100%;
+	position:absolute;
+	background-color:#ccc;
+	overflow:auto;
+	margin-left:auto;
+    margin-right:auto;
+}
+
+
+#mask {
+	width:100%;
+	height:1000%;
+	overflow:hidden;
+	background-image: url('../images/micagrafica_main_bg.jpg');
+}
+
+a:active{
+  outline: none;
+}
+
+:-moz-any-link:focus {
+  outline: none;
+}
+
+
+/* ---------------------- =NAVIGATION STYLES */
+	
+#navigation {
+  position: fixed;
+  text-align:center;
+  background-image: url('../images/micagrafica_navigation_bg.png');
+  background-repeat:no-repeat;
+  background-position: top; 
+  width: 900px;
+  height: 112px;
+  left: 50%;
+  margin-left: -458px;
+  z-index:1;
+
+
+}
+#navigation ul{
+    position: relative;
+	height: 75px;
+	padding: 0 0 0 178px;
+	list-style: none;
+	text-align: left; 
+    width: 900px;
+    margin:0 auto;
+}
+	
+#navigation li {
+	background:  url('../images/micagrafica_navigation_linkmousover.png')no-repeat 0 0;
+	float: left;
+	margin: 0 0 0 0;
+	width: 131px;
+	height: 75px;
+	padding-left: 0;
+}
+#navigation img{
+    border: 0;
+}
+
+
+/* ---------------------- =NAVIGATION ROLLOVER */
+a:link { color: red; }
+
+#navigation li:hover{ 
+  background-position: 0 -75px;
+}
+
+#navigation span{
+  display: none;
+}
+
+/* ---------------------- =PORTFOLIO NAVIGATION ROLLOVER */
+a:link { color: red; }
+
+#portnavigation li:hover{ 
+  background-position: 0 -51px;
+}
+
+#portnavigation span{
+  display: none;
+}
+
+#portnavigation ul{
+    position: relative;
+	height: 51px;
+	list-style: none;
+	text-align: left; 
+    margin:0 auto;
+}
+	
+#portnavigation li {
+	float: left;
+	margin: 0 0 0 0;
+	height: 51px;
+	padding-left: 0;
+}
+.webdesign {
+    background:  url('../images/micagrafica_portfoliosection_webdesign_link.jpg')no-repeat 0 0;
+	width: 166px;
+}
+.printdesign {
+    background:  url('../images/micagrafica_portfoliosection_printdesign_link.jpg')no-repeat 0 0;
+	width: 166px;
+}
+.sketchdesign {
+    background:  url('../images/micagrafica_portfoliosection_sketch_link.jpg')no-repeat 0 0;
+	width: 235px;
+}
+#portnavigation img{
+    border: 0;
+}
+/* ---------------------- =CONTENT STYLES */
+.item{
+	width:100%;
+	height:20%;
+	display:block;
+}	
+.content {
+	width:400px;
+	height:300px;
+	top:20%;
+	margin:0 auto;
+	position:relative;
+}
+.top {
+    float: right;
+	position:relative;
+	margin: -52px -50px 0 0;
+} 
+
+.topfooter {
+    float: right;
+	position:relative;
+	margin: 52px 52px 0 0;
+} 
+.floatleft{
+   float:left;
+}
+.floatright{
+  float: right;
+}
+/* ---------------------- =CONTENT MAIN */
+.main {
+    background:  url('../images/micagrafica_mainsection_bg.jpg');
+	width:100%;
+	height:900px;
+	background-repeat:no-repeat;
+    background-position: top; 
+	display:block;
+	text-align:center;
+}	
+.maincontent {
+	width:400px;
+	height:600px;
+	top:20%;
+	margin:0 auto;
+	position:relative;
+	padding: 0 0 0 380px;
+}
+.maincontent p{
+	text-align:justify;
+	font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: bold;
+    letter-spacing: normal;
+    line-height: 1.4em;
+	color: #9f9c9c;
+}
+.maincontent img{
+    float: left;
+	border:0;
+}
+
+.maincontent a{
+   color:#58c0ed;
+}
+/* ---------------------- =CONTENT PORTFOLIO*/
+.portfolio {
+    background:  url('../images/micagrafica_portfoliosection_bg2.jpg');
+	width:100%;
+	height:1250px;
+	background-repeat:no-repeat;
+    background-position: top; 
+	display:block;
+	text-align:center;
+}
+
+.portfoliocontent {
+	width:600px;
+	height:600px;
+	top:13%;
+	margin:0 auto;
+	position:relative;
+	padding: 0 0 0 100px;
+
+}
+.portfoliocontent p{
+	text-align:justify;
+	font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: bold;
+    letter-spacing: normal;
+    line-height: 1.4em;
+	color: #9f9c9c;
+	padding: 0 25px 0 25px;
+
+}
+.portfoliocontent img{
+	border:0;
+}
+
+.portfolio img{
+   padding: 0 0 0 25px;
+}
+
+.portfoliocontent a{
+   color:#58c0ed;
+}
+
+.portfoliopreview {
+   margin: 0 0 0 -150px;
+}
+
+#map1 {
+   position:relative;
+   display: block;
+   float:left;
+   height:73px; /* height of image map */
+   width:255px; /* width of image map */
+   background: url('../images/blanklink.png');
+   margin: 0 0 0 -240px;
+}
+#map2 {
+   position:relative;
+   display: block;
+   float:left;
+   height:73px; /* height of image map */
+   width:255px; /* width of image map */
+   background: url('../images/blanklink.png');
+   margin: 30px 0 0 -120px;
+ }
+#map3 {
+   position:relative;
+   display: block;
+   float:left;
+   height:73px; /* height of image map */
+   width:255px; /* width of image map */
+   background: url('../images/blanklink.png');
+   margin: 30px 0 0 40px;
+}
+#map4 {
+   position:relative;
+   display: block;
+   float:left;
+   height:73px; /* height of image map */
+   width:255px; /* width of image map */
+   background: url('../images/blanklink.png');
+   margin: -20px 0 0 100px;
+}
+
+
+
+
+/* ---------------------- =CONTENT PORTFOLIO_GRAPHICDESIGN*/
+.graphicportfolio {
+    background:  url('../images/micagrafica_portfoliosection_bg_sub.jpg');
+	width:100%;
+	height:1142px;
+	background-repeat:no-repeat;
+    background-position: top; 
+	display:block;
+	text-align:center;
+}
+.printportfolio {
+    background:  url('../images/micagrafica_portfoliosection_bg_sub2.jpg');
+	width:100%;
+	height:1142px;
+	background-repeat:no-repeat;
+    background-position: top; 
+	display:block;
+	text-align:center;
+}
+.sketchportfolio {
+    background:  url('../images/micagrafica_portfoliosection_bg_sub3.jpg');
+	width:100%;
+	height:1142px;
+	background-repeat:no-repeat;
+    background-position: top; 
+	display:block;
+	text-align:center;
+}
+.designs{
+   float:left;
+   margin: 0 5px 0 -18px;
+}
+/* ---------------------- =CONTENT ABOUT */
+.about {
+    background:  url('../images/micagrafica_aboutsection_bg.jpg');
+	width:100%;
+	height:911px;
+	background-repeat:no-repeat;
+    background-position: top; 
+	display:block;
+	text-align:center;
+}
+.aboutcontent {
+	width:600px;
+	height:600px;
+	top:18%;
+	margin:0 auto;
+	position:relative;
+	padding: 0 0 0 100px;
+
+}
+.aboutcontent p{
+	text-align:justify;
+	font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: bold;
+    letter-spacing: normal;
+    line-height: 1.4em;
+	color: #9f9c9c;
+
+}
+.aboutcontent img{
+	border:0;
+}
+
+.aboutcontent a{
+   color:#f457be;
+}
+
+/* ---------------------- =CONTENT CONTACT */	
+.contact {
+    background:  url('../images/micagrafica_contactsection_bg.jpg');
+	width:100%;
+	height:901px;
+	background-repeat:no-repeat;
+    background-position: top; 
+	display:block;
+	text-align:center;
+}
+.contactcontent {
+	width:600px;
+	height:600px;
+	top:18%;
+	margin:0 auto;
+	position:relative;
+	padding: 0 0 0 100px;
+
+}
+.contactcontent p{
+	text-align:justify;
+	font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: bold;
+    letter-spacing: normal;
+    line-height: 1.4em;
+	color: #9f9c9c;
+
+}
+.contactcontent img{
+	border:0;
+}
+
+.contactcontent a{
+   color:#5b585a;
+}
+/* ---------------------- =CONTENT FOOTER*/
+.footer {
+    background:  url('../images/micagrafica_footersection_bg.jpg');
+	width:100%;
+	height:200px;
+	background-repeat:no-repeat;
+    background-position: top; 
+	display:block;
+	text-align:center;
+}
+.footercontent {
+    background:  url('../images/test.png');
+	background-repeat:no-repeat;
+	width: 900px;
+	height: 540px;
+	top:30%;
+	padding:0 0 0 0;
+	margin:0 auto;
+	position:relative;
+}
+.footerlinks {
+    float: left;
+	padding: 100px 0 0 0;
+	width: 210px;
+	margin:0 0 0 30px;
+	text-align:left;
+	position:relative;
+}
+.footercontent p{
+	text-align:justify;
+	font-family: Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: bold;
+    letter-spacing: normal;
+    line-height: 1.4em;
+	color: #9f9c9c;
+
+}
+
+.footercontent img{
+	border:0;
+}
+
+/* ---------------------- =BOTTOM FOOTER*/
+.bottom {
+    background:  url('../images/micagrafica_footersection_bg_lines.jpg');
+	width:100%;
+	height:700px;
+    background-position: top; 
+	display:block;
+	text-align:center;
+}
+.bottomcontent {
+    background:  url('../images/micagrafica_footersection_bgtop_lines.jpg');
+	background-repeat:repeat-x;
+	background-position: top; 
+	width:100%;
+	height:99px;
+	display:block;
+	text-align:center;
+}

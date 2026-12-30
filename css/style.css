@@ -1,0 +1,64 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: bold;
+    letter-spacing: normal;
+    line-height: 1.4em;
+	color: #9f9c9c;
+}
+
+p {
+	font-size: 1.3em;
+	margin-bottom: 15px;
+}
+
+#page-wrap {
+	width: 900px;
+	margin: 0 0 0 0px;
+	min-height: 800px;
+	height: auto !important;
+	height: 800px;
+}
+
+#contact-area {
+	width: 500px;
+	margin-top: 25px;
+}
+
+#contact-area input, #contact-area textarea {
+	padding: 5px;
+	width: 420px;
+	font-family: Helvetica, sans-serif;
+	font-size: 1.4em;
+	margin-left: 15px;
+	border: 2px solid #ccc;
+}
+
+#contact-area textarea {
+	height: 90px;
+}
+
+#contact-area textarea:focus, #contact-area input:focus {
+	border: 2px solid #a45224;
+}
+
+#contact-area input.submit-button {
+	width: 100px;
+	float: right;
+}
+
+td.left {
+	width: 80px;
+	text-align: left;
+	font-size: 1.4em;
+}
+
+#catpcha-area {
+	margin-left: 200px;
+}
